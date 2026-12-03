@@ -1,6 +1,6 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>タナロク 売場｜売場の記録を、売上を伸ばす力に。</title>
-<meta name="description" content="道の駅・サービスエリア向けの販売実績の見える化・補充支援アプリ。補充前の数と補充した数を記録するだけで、販売数・売上・週のレポート・次回のおすすめ補充数が分かります。">
+<meta name="description" content="道の駅・サービスエリア・土産店に商品を卸し、自分たちで補充に回る会社のためのアプリ。入力は補充前の数と補充した数の2つだけ。販売数・売上・週のレポート・次回のおすすめ補充数が自動で出ます。最低契約期間なし。">
 <meta name="theme-color" content="#1d8aa3">
 <meta property="og:type" content="website"><meta property="og:title" content="タナロク 売場｜売場の記録を、売上を伸ばす力に。"><meta property="og:description" content="補充の記録から、販売数・売上・次回のおすすめ補充数まで。道の駅・サービスエリア向けアプリ。">
 <meta property="og:url" content="https://mare-corp-hp.mare-corp-info.workers.dev/tanaroku/uriba/"><meta property="og:image" content="https://mare-corp-hp.mare-corp-info.workers.dev/assets/uriba/rec.webp">
@@ -77,7 +77,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn.ghost{border:1.5px solid var(--rule);color:var(--ink)}
 .btn.ghost:hover{border-color:var(--teal);color:var(--teal)}
 .nav .btn{padding:8px 16px;font-size:.85rem}
-@media (max-width:820px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+@media (max-width:1040px){.nav ul{display:none}.nav .btn{margin-left:auto}}
 
 /* ---------- hero ---------- */
 .hero{position:relative;padding-block:clamp(48px,7vw,96px) clamp(64px,8vw,110px);overflow:hidden}
@@ -268,6 +268,72 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 footer{border-top:1px solid var(--rule);padding-block:28px;font-size:.8rem;color:var(--soft)}
 footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
+
+/* ---------- 見直し（2026-12）で足した部品 ---------- */
+.readers{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px;max-width:36em}
+.readers li{display:grid;grid-template-columns:9.5em 1fr;gap:10px;font-size:.95rem;color:var(--soft);border-top:1px solid var(--rule);padding-top:8px}
+.readers li b{color:var(--ink);font-weight:700}
+@media (max-width:520px){.readers li{grid-template-columns:1fr;gap:0}}
+.relief{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.relief span{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;font-weight:700;border:1px solid color-mix(in srgb,var(--teal) 45%,transparent);background:var(--teal-bg);color:var(--ink);border-radius:999px;padding:5px 14px}
+.relief svg{width:14px;height:14px;color:var(--teal)}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.fit li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
+.fit li svg{width:18px;height:18px;margin-top:6px;color:var(--teal)}
+.fit-say{margin-top:26px;font-family:var(--f-disp);font-weight:800;font-size:clamp(1.1rem,2.4vw,1.4rem)}
+@media (max-width:640px){.fit{grid-template-columns:1fr}}
+.prob .ans{color:var(--ink);font-weight:700;font-size:.95rem;border-top:1px dashed var(--rule);padding-top:12px}
+.ctaband{background:var(--teal-bg);border-block:1px solid color-mix(in srgb,var(--teal) 35%,transparent);padding-block:36px}
+.ctaband .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.ctaband p{font-family:var(--f-disp);font-weight:800;font-size:clamp(1.05rem,2.2vw,1.3rem)}
+.ctaband .cta-row{margin:0}
+.scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.scene{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:22px 20px;display:grid;gap:10px;align-content:start}
+.scene .sq{font:700 .78rem var(--f-body);color:var(--teal);letter-spacing:.04em}
+.scene p{color:var(--soft);font-size:.92rem}
+@media (max-width:900px){.scenes{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.scenes{grid-template-columns:1fr}}
+.counts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:6px;font-size:.95rem;color:var(--soft)}
+.counts b{font-family:var(--f-disp);color:var(--ink);font-size:1.05rem}
+.reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.reason{border-top:3px solid var(--teal);padding-top:18px;display:grid;gap:10px;align-content:start}
+.reason .rn{font:800 2.2rem/1 var(--f-disp);color:var(--teal)}
+.reason p{color:var(--soft);font-size:.94rem}
+@media (max-width:820px){.reasons{grid-template-columns:1fr}}
+.story{display:grid;gap:0;margin:0;border-top:1px solid var(--rule)}
+.story dt{font-size:.8rem;color:var(--teal);font-weight:700;padding-top:14px}
+.story dd{margin:2px 0 0;padding-bottom:14px;border-bottom:1px solid var(--rule);color:var(--ink);font-size:.95rem}
+.cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cmp{width:100%;min-width:620px;border-collapse:collapse;background:var(--paper);border:1px solid var(--rule);border-radius:20px;overflow:hidden;font-size:.92rem}
+.cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.cmp thead th{font-family:var(--f-disp);font-weight:800;background:var(--bg)}
+.cmp thead th.us{background:var(--teal);color:#fff}
+.cmp tbody th{font-weight:700;white-space:nowrap}
+.cmp td.us{background:var(--teal-bg);font-weight:700}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.flowlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:f}
+.flowlist li{counter-increment:f;background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:22px 20px;display:grid;gap:8px;align-content:start}
+.flowlist li::before{content:counter(f);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--paper);font:800 .95rem var(--f-disp)}
+.flowlist p{color:var(--soft);font-size:.92rem}
+@media (max-width:900px){.flowlist{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.flowlist{grid-template-columns:1fr}}
+.maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:start}
+.maker p+p{margin-top:16px}
+.maker h2 .ln{display:block}
+.maker .body p{color:var(--soft)}
+@media (max-width:820px){.maker{grid-template-columns:1fr;gap:20px}}
+.faq{display:grid;gap:10px;max-width:820px}
+.faq details{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";position:absolute;right:0;top:15px;color:var(--teal);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq details p{padding:0 0 18px;color:var(--soft);font-size:.94rem}
+.learn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;max-width:640px;text-align:left}
+.learn li{display:grid;grid-template-columns:18px 1fr;gap:8px;font-size:.94rem}
+.learn li svg{width:16px;height:16px;margin-top:6px;color:var(--teal)}
+@media (max-width:520px){.learn{grid-template-columns:1fr}}
+
 /* ---------- reveal (visible at rest) ---------- */
 .rv{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
 .js .rv:not(.in){transform:translateY(26px)}
@@ -279,14 +345,15 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <nav class="nav" aria-label="ページ内">
   <div class="w">
-    <a class="logo" href="/tanaroku/uriba/"><i><svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 12V7M8 12V4M13 12V9"/></svg></i>タナロク 売場 <small>by MARE</small></a>
+    <a class="logo" href="/tanaroku/uriba/"><i><svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 12V7M8 12V4M13 12V9"/></svg></i>タナロク 売場 <small>提供 MARE</small></a>
     <ul>
       <li><a href="#how">使い方</a></li>
+      <li><a href="#scene">活用シーン</a></li>
       <li><a href="#report">分かること</a></li>
       <li><a href="#case">事例</a></li>
-      <li><a href="#tanaroku">工場・倉庫との連動</a></li>
       <li><a href="#price">料金</a></li>
-      <li><a href="/">MARE</a></li>
+      <li><a href="#flow">導入の流れ</a></li>
+      <li><a href="#faq">よくある質問</a></li>
     </ul>
     <a class="btn pri" href="https://lin.ee/n3A1B0A" target="_blank" rel="noopener noreferrer">LINEで相談する</a>
   </div>
@@ -299,14 +366,23 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="w">
     <div>
       <div class="tnk-switch" role="navigation" aria-label="タナロクの2つの製品"><span>タナロク</span><a href="/tanaroku/">工場・倉庫</a><a href="/tanaroku/uriba/" aria-current="page">売場</a></div>
-      <span class="eyebrow">サービスエリア・お土産店・道の駅の売場に</span>
+      <span class="eyebrow">サービスエリア・土産店・道の駅の売場に</span>
       <h1><span class="ln">売場の記録を、</span><span class="ln ac">売上を伸ばす力に。</span></h1>
-      <p class="lead">サービスエリア・土産店・道の駅などに商品を卸し、自分たちで補充に回る会社のためのアプリ。売場で入れるのは<b>「補充前の数」と「補充した数」</b>だけ。販売数・売上・週と月のレポート・次回のおすすめ補充数は、タナロク 売場が出します。</p>
+      <p class="lead">道の駅・サービスエリア・土産店に商品を卸し、自分たちで補充に回る会社のためのアプリです。入力するのは<b>「補充前の数」と「補充した数」の2つだけ</b>。販売数・売上・週のレポート・次回のおすすめ補充数は自動で出ます。</p>
+      <ul class="readers">
+        <li><b>補充担当の方に</b><span>入力は2つだけ。売場でスマホから記録できます。</span></li>
+        <li><b>社長・経営の方に</b><span>売場ごとの売上と前週比・前年比が、週のレポートに並びます。</span></li>
+        <li><b>工場・製造の方に</b><span>売れた数を、作る数と出荷の判断に使えます。</span></li>
+      </ul>
+      <div class="relief" aria-label="安心してお試しいただくために">
+        <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg>最低契約期間なし</span>
+        <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg>売場・商品の登録はご自身なら無料</span>
+        <span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg>入力は2つだけ</span>
+      </div>
       <div class="cta-row">
         <a class="btn pri" href="https://lin.ee/n3A1B0A" target="_blank" rel="noopener noreferrer">LINEで相談する</a>
         <a class="btn ghost" href="#how">使い方を見る ↓</a>
       </div>
-      <div class="tags"><span>スマホで記録</span><span>販売数・売上を自動計算</span><span>週報・月報</span><span>前週比・前年比・目標比</span><span>おすすめ補充数</span><span>売上と在庫の構成比</span></div>
     </div>
     <div class="stage" aria-label="タナロク 売場の実際の画面（デモ売場）">
       <div class="phone p-l"><div class="screen"><img src="/assets/uriba/item.webp" data-shot="item" width="720" height="1320" loading="lazy" decoding="async" alt="商品別の構成比の画面"></div></div>
@@ -325,44 +401,40 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </header>
 
+<!-- FIT -->
+<section id="fit">
+  <div class="w">
+    <div class="head rv">
+      <span class="eyebrow">こんな会社に</span>
+      <h2>こんな会社のための<br>アプリです。</h2>
+    </div>
+    <ul class="fit rv">
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>道の駅やサービスエリアなど、いくつもの売場に商品を置いている</span></li>
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>補充は自分たちで回り、数を手帳やメモに残している</span></li>
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>連休や観光シーズンに、売り切れや持って行きすぎが起きる</span></li>
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>売場ごとの売れ方を、数字で見比べたい</span></li>
+    </ul>
+    <p class="fit-say rv">その手帳の記録を、タナロク 売場が次の補充につなげます。</p>
+  </div>
+</section>
+
 <!-- PROBLEMS -->
-<section id="problem">
+<section id="problem" style="padding-top:0">
   <div class="w">
     <div class="head rv">
       <span class="eyebrow">よくある困りごと</span>
       <h2>売場を回るたびに、<br>こんなことはありませんか？</h2>
     </div>
     <div class="probs">
-      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="28" height="22" rx="3"/><path d="M6 18h28M13 25h4M23 25h4"/><path d="M30 6l-4 4M10 6l4 4"/></svg><h3>連休や繁忙日に、売り切れてしまう</h3><p>棚が空いていた時間に、売れたはずの分を逃しているかもしれません。</p></div>
-      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 33V14l7-6 7 6v19M20 33V18l7-6 7 6v15M6 33h28"/><circle cx="13" cy="20" r="1.5"/><path d="M26 22h2"/></svg><h3>売場ごとの売れ方が分からない</h3><p>どの売場で、何が、どれだけ売れているのかが見えていない。</p></div>
-      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="13" r="6"/><path d="M9 33c1.5-6 6-9 11-9s9.5 3 11 9"/><path d="M29 6c2 1 3 3 3 5"/></svg><h3>補充量は担当者の経験だのみ</h3><p>次に何個持っていくかが、人によって違う。休めば分からなくなる。</p></div>
-      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h16l6 6v22H10z"/><path d="M26 6v6h6M15 19h12M15 25h8"/></svg><h3>記録はあるのに、使えていない</h3><p>手帳には毎回書いている。でも、売上を伸ばす判断には生かせていない。</p></div>
+      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="28" height="22" rx="3"/><path d="M6 18h28M13 25h4M23 25h4"/><path d="M30 6l-4 4M10 6l4 4"/></svg><h3>連休や繁忙日に、売り切れていませんか？</h3><p class="ans">前週・前年の売れ方を見比べて、持っていく数を決められます。</p></div>
+      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 33V14l7-6 7 6v19M20 33V18l7-6 7 6v15M6 33h28"/><circle cx="13" cy="20" r="1.5"/><path d="M26 22h2"/></svg><h3>売場ごとの売れ方、すぐに答えられますか？</h3><p class="ans">売場ごとの販売数と売上が、週と月のレポートに並びます。</p></div>
+      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="13" r="6"/><path d="M9 33c1.5-6 6-9 11-9s9.5 3 11 9"/><path d="M29 6c2 1 3 3 3 5"/></svg><h3>担当の方がお休みの日も、同じように補充できますか？</h3><p class="ans">次回のおすすめ補充数が出るので、誰が回っても目安があります。</p></div>
+      <div class="prob rv"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h16l6 6v22H10z"/><path d="M26 6v6h6M15 19h12M15 25h8"/></svg><h3>手帳の記録、書いたあとで見返せていますか？</h3><p class="ans">補充の記録が、そのまま販売数と売上になります。</p></div>
     </div>
   </div>
 </section>
 
-<!-- BEFORE / AFTER -->
-<section style="padding-top:0">
-  <div class="w">
-    <div class="head rv">
-      <span class="eyebrow">使う前と、使ったあと</span>
-      <h2>補充しているのに、<br>販売実績が見えていない？</h2>
-    </div>
-    <div class="compare">
-      <div class="lane before rv">
-        <h3><small>いま</small>記録は、書いたところで止まっている</h3>
-        <div class="flow"><span class="node">棚を確認</span><span class="arr">→</span><span class="node">補充する</span><span class="arr">→</span><span class="node">手帳に書く</span><span class="arr">→</span><span class="end">そのまま</span></div>
-        <p class="say">売れた数や売上を出すには、あとから手で計算が必要です。</p>
-      </div>
-      <div class="lane after rv">
-        <h3><small>タナロク 売場</small>記録が、次の補充につながる</h3>
-        <div class="flow"><span class="node">棚を確認</span><span class="arr">→</span><span class="node">補充する</span><span class="arr">→</span><span class="node">スマホで記録</span><span class="arr">→</span><span class="node key">販売数・売上</span></div>
-        <div class="loop"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M27 12a11 11 0 1 0 1 9"/><path d="M28 5v7h-7"/></svg>次の補充の判断へ</div>
-      </div>
-    </div>
-    <p class="punch rv">記録を残すだけで終わらせず、<em>次の補充判断に活かす。</em></p>
-  </div>
-</section>
+<div class="ctaband"><div class="w"><p>まずは、実際の画面を見ながらご相談ください。</p><div class="cta-row"><a class="btn pri" href="https://lin.ee/n3A1B0A" target="_blank" rel="noopener noreferrer">LINEで相談する</a><a class="btn ghost" href="#how">使い方を見る</a></div></div></div>
 
 <!-- HOW -->
 <section id="how" style="background:var(--paper);border-block:1px solid var(--rule)">
@@ -374,25 +446,25 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <div class="steps-wrap">
       <div class="steplist">
         <article class="step on" data-i="0">
-          <span class="sn">STEP 01</span>
+          <span class="sn">手順 1</span>
           <h3>補充前の数を入れる</h3>
           <p>売場に着いたら、棚に残っている数を「補充前」に入れます。前回の補充後の数も、横に表示されています。</p>
           <div class="mfig"><div class="phone"><div class="screen"><img src="/assets/uriba/record.webp" data-shot="record" width="720" height="1320" loading="lazy" decoding="async" alt="記録画面の補充前の欄"><div class="hl" style="--x:7.5%;--y:28.1%;--w:28%;--h:10.6%"></div><span class="pin" style="left:9.5%;top:28.1%">1</span><div class="hl" style="--x:52.7%;--y:24.1%;--w:39.5%;--h:3.9%"></div></div></div></div>
         </article>
         <article class="step" data-i="1">
-          <span class="sn">STEP 02</span>
+          <span class="sn">手順 2</span>
           <h3>補充した数を入れると、その場で結果が出る</h3>
           <p>持ち込んだ数を「補充」に入れると、すぐ下に補充後の数・販売数・売上と、次回のおすすめ補充数が出ます。確かめたら「この内容で記録する」を押します。途中で閉じても、入力は下書きとして残ります。</p>
           <div class="mfig"><div class="phone"><div class="screen"><img src="/assets/uriba/rec.webp" data-shot="rec" width="720" height="1320" loading="lazy" decoding="async" alt="記録画面。補充前10・補充2を入れると、補充後12・販売8個・次回のおすすめ10が出る"><div class="hl" style="--x:8.1%;--y:38.6%;--w:83.9%;--h:6.9%"></div><span class="pin" style="left:10.1%;top:38.6%">2</span></div></div></div>
         </article>
         <article class="step" data-i="2">
-          <span class="sn">STEP 03</span>
+          <span class="sn">手順 3</span>
           <h3>販売数・売上を確かめる</h3>
           <p>記録は日付ごとに「ノート」にたまります。「補充後」「補充前」「販売数」を切り替えて、商品ごとの動きを一覧で見られます。数字を押せば、あとから修正もできます。</p>
           <div class="mfig"><div class="phone"><div class="screen"><img src="/assets/uriba/note.webp" data-shot="note" width="720" height="1320" loading="lazy" decoding="async" alt="ノート画面"><div class="hl" style="--x:3.6%;--y:15%;--w:78.4%;--h:7.8%"></div><span class="pin" style="left:5.6%;top:15%">3</span><div class="hl" style="--x:81.6%;--y:28.5%;--w:13.9%;--h:45.4%"></div></div></div></div>
         </article>
         <article class="step" data-i="3">
-          <span class="sn">STEP 04</span>
+          <span class="sn">手順 4</span>
           <h3>次の補充の判断に使う</h3>
           <p>「分析」では、週の売上・目標比・前週比・前年比を、日別・部門別・商品別に確認できます。「補充」では、次回に持っていく数を、おすすめを見ながらまとめて決められます。</p>
           <div class="mfig"><div class="phone"><div class="screen"><img src="/assets/uriba/week.webp" data-shot="week" width="720" height="1320" loading="lazy" decoding="async" alt="週のレポート画面"><div class="hl" style="--x:7.2%;--y:20.8%;--w:85.6%;--h:6.4%"></div><span class="pin" style="left:9.2%;top:20.8%">4</span><div class="hl" style="--x:7.5%;--y:35.3%;--w:85%;--h:21.9%"></div></div></div></div>
@@ -409,6 +481,22 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </section>
 
+<!-- SCENES -->
+<section id="scene">
+  <div class="w">
+    <div class="head rv">
+      <span class="eyebrow">活用シーン</span>
+      <h2>こんな場面で使えます。</h2>
+    </div>
+    <div class="scenes">
+      <div class="scene rv"><span class="sq">場面 1</span><h3>連休・お盆・年末の前に</h3><p>前年の同じ時期の売れ方を見て、持っていく数を決めます。</p></div>
+      <div class="scene rv"><span class="sq">場面 2</span><h3>毎週の振り返りに</h3><p>週のレポートで、売場ごとの前週比を確かめます。</p></div>
+      <div class="scene rv"><span class="sq">場面 3</span><h3>社長への報告に</h3><p>目標比と見通しで、月末まで1日あたりいくら売ればよいかが分かります。</p></div>
+      <div class="scene rv"><span class="sq">場面 4</span><h3>工場の生産計画に</h3><p>工場・倉庫のタナロクとつなぎ、売れた数を作る数の判断に使います。</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- REPORT -->
 <section id="report">
   <div class="w">
@@ -416,6 +504,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <span class="eyebrow">売上の振り返り</span>
       <h2>売場の状況が、数字で分かる。</h2>
       <p class="lead">記録から、週と月のレポートが自動でできます。売場を切り替えれば売場ごとに、「全売場」を選べば会社全体で見比べられます。</p>
+      <p class="counts"><span>比べる軸は <b>目標比・前週比・前年比の3つ</b></span><span>レポートは <b>週と月の2種類</b></span><span>構成比は <b>部門別と商品別</b></span></p>
     </div>
     <div class="gal">
       <div class="card rv">
@@ -479,13 +568,34 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </section>
 
+<!-- REASONS -->
+<section id="reason" style="padding-top:0">
+  <div class="w">
+    <div class="head rv">
+      <span class="eyebrow">選ばれる理由</span>
+      <h2>タナロク 売場が<br>大切にしていること。</h2>
+    </div>
+    <div class="reasons">
+      <div class="reason rv"><span class="rn num">01</span><h3>いくつ売れたかから始める。</h3><p>金額より数のほうが、売場に立つ誰にでも分かります。いくつ売れたかが分かれば、いくつ持っていくかが決められます。</p></div>
+      <div class="reason rv"><span class="rn num">02</span><h3>決めるのは、担当の方。</h3><p>おすすめ補充数は目安です。売場をいちばん知っている担当の方の判断に、数字の根拠を添えます。</p></div>
+      <div class="reason rv"><span class="rn num">03</span><h3>工場から棚まで、一本の線で。</h3><p>工場・倉庫のタナロクとつなぐと、作った数と売れた数を同じ流れで追えます。</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- CASE -->
 <section id="case" style="background:var(--paper);border-block:1px solid var(--rule)">
   <div class="w case">
     <div class="head rv" style="margin:0">
       <span class="eyebrow">事例｜富山の水産加工会社</span>
-      <h2>記録を数字にして、<br>初めて分かったこと。</h2>
-      <p class="lead">毎回の補充を手帳に書き続けていた会社で、その記録を数字にして分析しました。見えてきたのは、連休の欠品の割合が平日の3〜5倍になっていることでした。</p>
+      <h2>手帳の記録を数字にしたら、連休の欠品が平日の3〜5倍だと分かった。</h2>
+      <p class="lead">補充の記録を数字にすると、なんとなく感じていた売れ方の差が、はっきりした倍率で見えました。</p>
+      <dl class="story">
+        <dt>会社のようす</dt><dd>富山の水産加工会社。サービスエリアの売場に卸し、自分たちで補充に回っています。記録は手帳でした。</dd>
+        <dt>それまで</dt><dd>補充した数は手帳に書いていましたが、売れた数や売上は、あとから計算しないと分かりませんでした。</dd>
+        <dt>使い方</dt><dd>売場で「補充前の数」と「補充した数」をスマホに入れ、週のレポートで売場ごとの売れ方を確かめています。</dd>
+        <dt>分かったこと</dt><dd>連休の欠品の割合は、平日の3〜5倍でした。また、売上の構成比と棚の在庫の構成比がほぼ一致していて、週末は多めに、平日は少なめに補充してきたやり方が、数字でも裏づけられました。</dd>
+      </dl>
       <p class="note">ある1社の分析で分かった傾向です。すべての売場に当てはまるとは限りません。</p>
     </div>
     <div class="rv" style="display:grid;gap:22px">
@@ -496,6 +606,30 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
         <div class="bar"><span>連休</span><div class="track"><div class="range"></div></div></div>
         <div class="scale"><span></span><div><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<div class="ctaband"><div class="w"><p>あなたの売場でも、数字で見てみませんか。</p><div class="cta-row"><a class="btn pri" href="https://lin.ee/n3A1B0A" target="_blank" rel="noopener noreferrer">LINEで相談する</a><a class="btn ghost" href="#price">料金を見る</a></div></div></div>
+
+<!-- COMPARE -->
+<section id="compare">
+  <div class="w">
+    <div class="head rv">
+      <span class="eyebrow">ほかのやり方との違い</span>
+      <h2>手帳や表計算と、<br>何が違うのか。</h2>
+      <p class="lead">手帳の良さはそのままに、その続きを自動にします。</p>
+    </div>
+    <div class="cmp-wrap rv">
+      <table class="cmp">
+        <thead><tr><th scope="col"></th><th scope="col">手帳・メモ</th><th scope="col">表計算ソフト</th><th scope="col" class="us">タナロク 売場</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">記録の手間</th><td>その場で書ける</td><td>あとで打ち込み直す</td><td class="us">その場でスマホに2つ入力</td></tr>
+          <tr><th scope="row">販売数・売上</th><td>あとで手計算</td><td>式を組めば出る</td><td class="us">入力した時点で出る</td></tr>
+          <tr><th scope="row">週・月のレポート</th><td>作らない</td><td>自分で作る</td><td class="us">自動でできる</td></tr>
+          <tr><th scope="row">次回の補充数</th><td>担当者が決める</td><td>担当者が決める</td><td class="us">目安が出て、担当者が決める</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
@@ -590,14 +724,71 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
 </section>
 
+<!-- FLOW -->
+<section id="flow" style="padding-top:0">
+  <div class="w">
+    <div class="head rv">
+      <span class="eyebrow">導入の流れ</span>
+      <h2>ご相談から、記録を始めるまで。</h2>
+    </div>
+    <ol class="flowlist">
+      <li class="rv"><h3>LINEかメールでご相談</h3><p>売場の数と、今の記録の仕方をお聞かせください。</p></li>
+      <li class="rv"><h3>デモ画面でご説明</h3><p>記録から週のレポートまでを、実際の画面でお見せします。</p></li>
+      <li class="rv"><h3>売場と商品の登録</h3><p>ご自身で登録すれば無料です。代行もお受けします。</p></li>
+      <li class="rv"><h3>記録を始める</h3><p>いつもの補充のときにスマホで入力します。伴走プランでは月1回の面談で数字を一緒に読みます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- MAKER -->
+<section id="maker" style="background:var(--paper);border-block:1px solid var(--rule)">
+  <div class="w maker">
+    <div class="head rv" style="margin:0">
+      <span class="eyebrow">作った人</span>
+      <h2><span class="ln">売場で育った</span><span class="ln">考え方を、</span><span class="ln">地域の売場へ。</span></h2>
+    </div>
+    <div class="body rv">
+      <p>タナロク 売場をつくったのは、ユニクロで店長として、売場を数字で回してきた2人です。</p>
+      <p>そのうち1人の実家は富山の水産加工会社で、サービスエリアの売場への補充を手帳に記録していました。その記録を数字にしたとき、連休の欠品が平日の3〜5倍だと初めて分かりました。</p>
+      <p>売れた数から、持っていく数を決める。この考え方を、同じように売場を回る会社に届けたくて、このアプリをつくりました。</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="w">
+    <div class="head rv">
+      <span class="eyebrow">ご質問</span>
+      <h2>よくあるご質問</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>最低契約期間はありますか？</summary><p>ありません。当月中にお申し出いただければ、その月末で終了します。</p></details>
+      <details><summary>料金はいくらですか？</summary><p>上の<a href="#price">料金</a>をご覧ください。年払いの割引もあります。</p></details>
+      <details><summary>売場はいくつまで登録できますか？</summary><p>プランによって2か所から10か所までです。それ以上もご相談ください。</p></details>
+      <details><summary>何人で使えますか？</summary><p>プランごとの人数を超える分も、追加できます。</p></details>
+      <details><summary>これまでの手帳の記録は使えますか？</summary><p>伴走プランでは、直近1年分を取り込みます。</p></details>
+      <details><summary>おすすめ補充数どおりに置けば売れますか？</summary><p>おすすめ数は目安で、販売数を保証するものではありません。最終的な判断は担当の方にお任せしています。</p></details>
+      <details><summary>工場や倉庫の在庫管理とつなげられますか？</summary><p>工場・倉庫向けの<a href="/tanaroku/">タナロク</a>と連動できます。</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact" style="background:var(--paper);border-top:1px solid var(--rule)">
   <div class="w final rv">
-    <span class="eyebrow">デモ</span>
-    <h2>まずは実際の画面をご覧いただき、貴社の売場管理に活用できるかご相談ください。</h2>
-    <p class="lead">デモ売場の画面で、記録から週のレポートまでをご案内します。</p>
+    <span class="eyebrow">ご相談</span>
+    <h2>まずは、実際の画面を見てみませんか。</h2>
+    <p class="lead">記録から週のレポートまで、デモ売場の画面でご案内します。使えそうかどうかのご相談だけでも歓迎します。</p>
+    <p style="font-weight:700">LINEのご相談で分かること</p>
+    <ul class="learn">
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>タナロク 売場でできること</span></li>
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>料金とプラン</span></li>
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>デモ画面での使い方</span></li>
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8.5l3 3 7-7"/></svg><span>御社の売場と今の記録の仕方に合わせた使い方</span></li>
+    </ul>
     <div class="cta-row">
-      <a class="btn pri" href="https://lin.ee/n3A1B0A" target="_blank" rel="noopener noreferrer">LINEでデモを相談する</a>
+      <a class="btn pri" href="https://lin.ee/n3A1B0A" target="_blank" rel="noopener noreferrer">LINEで相談する</a>
       <a class="btn ghost" href="https://uriba.tanaroku.com/" target="_blank" rel="noopener">タナロク 売場を開く ↗</a>
     </div>
     <p class="url">LINEが使えない場合：mare.corp.info@gmail.com</p>
